@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيادة الدكتور | أسنان - Dental Clinic</title>
+    <meta name="description" content="عيادة أسنان متخصصة تقدم أفضل الخدمات الطبية لصحة أسنانك. احجز موعدك الآن عبر الواتساب.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">🦷</div>
+                <div class="logo-text">
+                    <span class="logo-title">د. محمد سلمان الزريجاوي</span>
+                    <span class="logo-sub">Dental Clinic</span>
+                </div>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#hours">أوقات الدوام</a></li>
+                <li><a href="#booking">احجز موعد</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+            <button class="nav-cta" onclick="scrollToBooking()">احجز الآن</button>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">⭐ عيادة موثوقة</div>
+            <h1 class="hero-title">
+                ابتسامتك<br>
+                <span class="gradient-text">أولويتنا الأولى</span>
+            </h1>
+            <p class="hero-desc">نقدم أرقى خدمات طب الأسنان بأيدي متخصصة وتقنيات حديثة لنمنحك ابتسامة مشرقة وصحة مثالية</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToBooking()">
+                    📅 احجز موعدك الآن
+                </button>
+                <button class="btn-secondary" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+                    اكتشف خدماتنا
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-num">+1000</span>
+                    <span class="stat-label">مراجع </span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num">15+</span>
+                    <span class="stat-label">سنة خبرة</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num">100%</span>
+                    <span class="stat-label">رضا العملاء</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-card-float card-1">
+                <span>✅</span> موعد مؤكد
+            </div>
+            <div class="hero-card-float card-2">
+                <span>⏰</span> انتظار قصير
+            </div>
+            <div class="tooth-illustration">
+                <div class="tooth-main">🦷</div>
+                <div class="tooth-ring ring-1"></div>
+                <div class="tooth-ring ring-2"></div>
+                <div class="tooth-ring ring-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">خدماتنا المتميزة</span>
+                <h2>ما الذي نقدمه لك؟</h2>
+                <p>نوفر مجموعة شاملة من خدمات طب الأسنان بأعلى معايير الجودة</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-delay="0">
+                    <div class="service-icon">🔬</div>
+                    <h3>فحص وتشخيص</h3>
+                    <p>فحص شامل لصحة الأسنان واللثة مع تصوير رقمي دقيق</p>
+                </div>
+                <div class="service-card" data-delay="100">
+                    <div class="service-icon">✨</div>
+                    <h3>تبييض الأسنان</h3>
+                    <p>احصل على ابتسامة مشرقة باستخدام أحدث تقنيات التبييض الآمنة</p>
+                </div>
+                <div class="service-card" data-delay="200">
+                    <div class="service-icon">🛡️</div>
+                    <h3>حشو وعلاج</h3>
+                    <p>علاج التسوس والحشوات بمواد عالية الجودة وألوان طبيعية</p>
+                </div>
+                <div class="service-card" data-delay="300">
+                    <div class="service-icon">👑</div>
+                    <h3>تركيب التيجان</h3>
+                    <p>تيجان وجسور خزفية بأعلى مستوى من الدقة والجماليات</p>
+                </div>
+                <div class="service-card" data-delay="400">
+                    <div class="service-icon">📐</div>
+                    <h3>تقويم الأسنان</h3>
+                    <p>تقويم تقليدي وشفاف لتصحيح وضع الأسنان بشكل مثالي</p>
+                </div>
+                <div class="service-card" data-delay="500">
+                    <div class="service-icon">🏥</div>
+                    <h3>زراعة الأسنان</h3>
+                    <p>زرع الأسنان المفقودة بتقنية متطورة لنتائج دائمة وطبيعية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Hours Section -->
+    <section class="hours" id="hours">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-badge white">أوقات الدوام</span>
+                <h2>متى نكون هنا لك؟</h2>
+                <p>نحرص على توفير أوقات مرنة تناسب جدولك اليومي</p>
+            </div>
+            <div class="hours-wrapper">
+                <div class="hours-card">
+                    <div class="hours-grid">
+                        <div class="day-row">
+                            <div class="day-name">
+                                <span class="day-dot active"></span>
+                                الأحد
+                            </div>
+                            <div class="day-time">9:00 ص — 1:00 م &nbsp;|&nbsp; 4:00 م — 9:00 م</div>
+                            <div class="day-status open">مفتوح</div>
+                        </div>
+                        <div class="day-row">
+                            <div class="day-name">
+                                <span class="day-dot active"></span>
+                                الاثنين
+                            </div>
+                            <div class="day-time">9:00 ص — 1:00 م &nbsp;|&nbsp; 4:00 م — 9:00 م</div>
+                            <div class="day-status open">مفتوح</div>
+                        </div>
+                        <div class="day-row">
+                            <div class="day-name">
+                                <span class="day-dot active"></span>
+                                الثلاثاء
+                            </div>
+                            <div class="day-time">9:00 ص — 1:00 م &nbsp;|&nbsp; 4:00 م — 9:00 م</div>
+                            <div class="day-status open">مفتوح</div>
+                        </div>
+                        <div class="day-row">
+                            <div class="day-name">
+                                <span class="day-dot active"></span>
+                                الأربعاء
+                            </div>
+                            <div class="day-time">9:00 ص — 1:00 م &nbsp;|&nbsp; 4:00 م — 9:00 م</div>
+                            <div class="day-status open">مفتوح</div>
+                        </div>
+                        <div class="day-row">
+                            <div class="day-name">
+                                <span class="day-dot active"></span>
+                                الخميس
+                            </div>
+                            <div class="day-time">9:00 ص — 2:00 م</div>
+                            <div class="day-status open">مفتوح</div>
+                        </div>
+                        <div class="day-row">
+                            <div class="day-name">
+                                <span class="day-dot closed"></span>
+                                الجمعة
+                            </div>
+                            <div class="day-time">—</div>
+                            <div class="day-status closed">مغلق</div>
+                        </div>
+                        <div class="day-row">
+                            <div class="day-name">
+                                <span class="day-dot active"></span>
+                                السبت
+                            </div>
+                            <div class="day-time">10:00 ص — 2:00 م</div>
+                            <div class="day-status open">مفتوح</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hours-info">
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <h4>تواصل معنا</h4>
+                        <p>للاستفسار عن المواعيد أو الحالات الطارئة</p>
+                        <a href="tel:+9647838961471" class="info-link">+964 7838961471</a>
+                    </div>
+                    <div class="info-card emergency">
+                        <div class="info-icon">🚨</div>
+                        <h4>حالات الطوارئ</h4>
+                        <p>نستقبل الحالات الطارئة على مدار الساعة عبر الواتساب</p>
+                        <a href="https://wa.me/9647838961471" target="_blank" class="info-link whatsapp">تواصل عبر واتساب</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">حجز المواعيد</span>
+                <h2>احجز موعدك الآن</h2>
+                <p>أملأ البيانات أدناه وسيتم إرسالها مباشرة عبر الواتساب لتأكيد حجزك</p>
+            </div>
+            <div class="booking-wrapper">
+                <div class="booking-form-card">
+                    <div class="form-header">
+                        <div class="whatsapp-badge">
+                            <svg viewBox="0 0 24 24" class="wa-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                            سيتم إرسال الحجز عبر واتساب
+                        </div>
+                    </div>
+                    <form id="bookingForm" onsubmit="sendWhatsApp(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="patientName">الاسم الكامل <span class="required">*</span></label>
+                                <input type="text" id="patientName" placeholder="أدخل اسمك الكامل" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="patientPhone">رقم الجوال <span class="required">*</span></label>
+                                <input type="tel" id="patientPhone" placeholder="05xxxxxxxx" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="patientAge">العمر</label>
+                                <input type="number" id="patientAge" placeholder="العمر بالسنوات" min="1" max="120">
+                            </div>
+                            <div class="form-group">
+                                <label for="serviceType">نوع الخدمة <span class="required">*</span></label>
+                                <select id="serviceType" required>
+                                    <option value="">اختر نوع الخدمة</option>
+                                    <option value="فحص وتشخيص">فحص وتشخيص</option>
+                                    <option value="تبييض الأسنان">تبييض الأسنان</option>
+                                    <option value="حشو وعلاج">حشو وعلاج</option>
+                                    <option value="تركيب التيجان">تركيب التيجان</option>
+                                    <option value="تقويم الأسنان">تقويم الأسنان</option>
+                                    <option value="زراعة الأسنان">زراعة الأسنان</option>
+                                    <option value="خلع أسنان">خلع أسنان</option>
+                                    <option value="علاج جذور">علاج جذور</option>
+                                    <option value="أخرى">أخرى</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="preferredDate">التاريخ المفضل <span class="required">*</span></label>
+                                <input type="date" id="preferredDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="preferredTime">الوقت المفضل <span class="required">*</span></label>
+                                <select id="preferredTime" required>
+                                    <option value="">اختر الوقت</option>
+                                    <option value="9:00 صباحاً">9:00 صباحاً</option>
+                                    <option value="10:00 صباحاً">10:00 صباحاً</option>
+                                    <option value="11:00 صباحاً">11:00 صباحاً</option>
+                                    <option value="12:00 ظهراً">12:00 ظهراً</option>
+                                    <option value="1:00 ظهراً">1:00 ظهراً</option>
+                                    <option value="4:00 مساءً">4:00 مساءً</option>
+                                    <option value="5:00 مساءً">5:00 مساءً</option>
+                                    <option value="6:00 مساءً">6:00 مساءً</option>
+                                    <option value="7:00 مساءً">7:00 مساءً</option>
+                                    <option value="8:00 مساءً">8:00 مساءً</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group full">
+                            <label for="notes">ملاحظات إضافية</label>
+                            <textarea id="notes" placeholder="اكتب أي ملاحظات أو معلومات إضافية تود إخبارنا بها..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" id="submitBtn">
+                            <svg viewBox="0 0 24 24" class="wa-icon-btn"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                            إرسال الحجز عبر واتساب
+                        </button>
+                    </form>
+                </div>
+                <div class="booking-info-side">
+                    <div class="booking-tip">
+                        <h4>📋 كيف يعمل الحجز؟</h4>
+                        <div class="tip-steps">
+                            <div class="tip-step">
+                                <span class="step-num">1</span>
+                                <span>أملأ البيانات المطلوبة في النموذج</span>
+                            </div>
+                            <div class="tip-step">
+                                <span class="step-num">2</span>
+                                <span>اضغط زر الإرسال عبر واتساب</span>
+                            </div>
+                            <div class="tip-step">
+                                <span class="step-num">3</span>
+                                <span>سيتم فتح واتساب تلقائياً بمعلوماتك</span>
+                            </div>
+                            <div class="tip-step">
+                                <span class="step-num">4</span>
+                                <span>أرسل الرسالة وانتظر تأكيد الحجز</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="booking-note">
+                        <span class="note-icon">⚡</span>
+                        <p>يتم تأكيد الحجز خلال <strong>30 دقيقة</strong> من وقت الإرسال خلال ساعات الدوام</p>
+                    </div>
+                    <div class="direct-wa">
+                        <p>أو تواصل معنا مباشرة:</p>
+                        <a href="https://wa.me/9647838961471" target="_blank" class="wa-direct-btn">
+                            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                            +9647838961471
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">تواصل معنا</span>
+                <h2>نحن هنا لمساعدتك</h2>
+            </div>
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h4>العنوان</h4>
+                    <p>الرميثة - شارع الاطباء - فرع د.علية<br>السماوة - تقاطع الشعبية - فوق د.حيدر رسول</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h4>الهاتف</h4>
+                    <a href="tel:+9647838961471">+9647838961471</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h4>واتساب</h4>
+                    <a href="https://wa.me/9647838961471" target="_blank">+9647838961471</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h4>البريد الإلكتروني</h4>
+                    <a href="mailto:[EMAIL_ADDRESS]">[EMAIL_ADDRESS]</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span>🦷</span>
+                <span>د.محمد سلمان الزريجاوي </span>
+            </div>
+            <p>© 2026 جميع الحقوق محفوظة | عيادة محمد سلمان الزريجاوي</p>
+            <div class="footer-links">
+                <a href="#home">الرئيسية</a>
+                <a href="#services">الخدمات</a>
+                <a href="#booking">احجز موعد</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Toast -->
+    <div class="toast" id="toast">
+        ✅ تم إعداد الرسالة! سيتم فتح واتساب الآن...
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
